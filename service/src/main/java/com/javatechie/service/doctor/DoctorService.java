@@ -22,7 +22,7 @@ public class DoctorService {
     @PostConstruct
     public void initDoctor(){
         repository.saveAll(Stream.of
-                (new Doctor(200,"John","Cardiac"),
+                (new Doctor(101,"John","Cardiac"),
                         new Doctor(102,"peter","eye"))
                 .collect(Collectors.toList()));
     }
